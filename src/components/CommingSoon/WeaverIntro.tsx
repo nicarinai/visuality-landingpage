@@ -46,7 +46,7 @@ export default function WeaverIntro() {
                 className="md:w-[40px] w-6"
               />
               <h1 className="md:text-4xl text-xl font-semibold text-white">
-                Comming Soon
+                Coming Soon
               </h1>
             </div>
             <p className="md:text-lg text-sm font-mono">
